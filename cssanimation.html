@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css Animation</title>
+    <style>
+           img{
+            width: 100px;
+            height: 100px;
+            margin: 5px 0;
+            position: relative;
+            animation:hello 4s 1s ease alternate-reverse
+            
+        }
+        @keyframes hello{
+       0% {
+            left: 0;
+            top:0;
+       }
+         
+        25%{
+            left:300px;
+            top:0;
+            border:5px solid red
+        }
+        50%{
+            left:300px;
+            top: 300px;
+            border: 5px solid green;
+            border-radius: 30%;
+        }
+        75%{
+            left: 0;
+            top: 300px;
+            border: 5px solid blue;
+
+
+        }
+         100% {
+        left: 0;
+        top: 0;
+        border: 5px solid transparent;
+        border-radius: 0;
+    }
+    </style>
+</head>
+<body>
+         
+                <img src="images/student-avatar (2).svg" alt="">
+
+
+</body>
+</html>
